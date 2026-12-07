@@ -1,7 +1,7 @@
 {
   "id": "condor",
   "name": "Condor",
-  "stand": "30.11.2026, 10:04 Uhr",
+  "stand": "07.12.2026, 07:55 Uhr",
   "log": [
     "Erstellt am 19.10.2026. Alle Einträge stammen aus der ersten Recherche.",
     "19.10.2026, 12:54 Uhr: Keine Änderungen",
@@ -34,7 +34,8 @@
     "23.11.2026, 07:46 Uhr: Keine Änderungen",
     "23.11.2026, 12:17 Uhr: Neues Feld \"e\" (erfasst am) je Eintrag ergänzt. Keine inhaltlichen Änderungen.",
     "23.11.2026, 12:28 Uhr: Flugpläne W2027 (Stand 23.11.2026) und S2027 (Stand 22.11.2026) abgeglichen: Tel Aviv (Winter nicht ganzsaisonal), Johannesburg (im Sommer 2027 nicht enthalten) und Triest (im Sommerplan nicht aufgeführt) ergänzt.",
-    "30.11.2026, 10:04 Uhr: Flugpläne W2027 (Stand 30.11.2026) und S2027 (Stand 29.11.2026) erneut abgeglichen: Tel Aviv, Triest und Johannesburg unverändert, Johannesburg im Winter jetzt Mo* (nicht ganzsaisonal) und Sa."
+    "30.11.2026, 10:04 Uhr: Flugpläne W2027 (Stand 30.11.2026) und S2027 (Stand 29.11.2026) erneut abgeglichen: Tel Aviv, Triest und Johannesburg unverändert, Johannesburg im Winter jetzt Mo* (nicht ganzsaisonal) und Sa.",
+    "07.12.2026, 07:55 Uhr: A330neo D-ANRR als übernommen eingetragen (19. A330neo, aeroTELEGRAPH 23.11.2026), Bestand A330-900 auf 19 gesetzt."
   ],
   "routen": {
     "neu": [
@@ -66,13 +67,13 @@
     ]
   },
   "flotte": {
-    "bestandStand": "Stand Juli 2026 (55 Flugzeuge, alle Airbus). Seit 20.09.2026 kommt ein geleaster A321 (D-AIAH) hinzu.",
+    "bestandStand": "Stand Juli 2026 (55 Flugzeuge, alle Airbus). Seit 20.09.2026 kommt ein geleaster A321 (D-AIAH) hinzu, seit 23.11.2026 die 19. A330neo (D-ANRR, Zahl laut aeroTELEGRAPH).",
     "bestand": [
-      ["A320-200", 9], ["A320neo", 7], ["A321-200", 12], ["A321neo", 9], ["A330-900", 18]
+      ["A320-200", 9], ["A320neo", 7], ["A321-200", 12], ["A321neo", 9], ["A330-900", 19]
     ],
     "plus": [
       { "t": "new", "e": "19.10.2026", "w": "Airbus A321 D-AIAH (ex Smart Lynx)", "d": "übernommen 20.09.2026", "n": "16 Jahre alt, von Aircastle geleast. Im Linienbetrieb seit 02.10.2026. Am 03.10. kurz wegen Prüfung eines Cockpitfensters aus dem Verkehr, seit 05.10. wieder im Einsatz." },
-      { "t": "chg", "e": "19.10.2026", "w": "Airbus A330neo D-ANRR", "d": "Lieferung 2. Hälfte Nov 2026", "n": "Verzögert, weil Airbus nach einem Werkzeugfund im Höhenleitwerk Maschinen in der Produktion nachprüfen musste." },
+      { "t": "chg", "e": "07.12.2026", "w": "Airbus A330neo D-ANRR", "d": "übernommen, Überführung nach Frankfurt Mitte/Ende November 2026", "n": "Verspätet, weil Airbus nach einem Werkzeugfund im Höhenleitwerk Maschinen in der Produktion nachprüfen musste. Laut aeroTELEGRAPH (23.11.2026) ist es Condors 19. A330neo, die Langstreckenflotte ist so groß wie seit Jahren nicht. Geplant sind insgesamt 25 A330neo." },
       { "t": "new", "e": "19.10.2026", "w": "3 weitere A330neo", "d": "bis Ende 2027", "n": "Teil der Bestellung von vier A330neo vom Juli 2025. Die Langstreckenflotte soll bis 2031 auf 25 Flugzeuge wachsen." },
       { "t": "chg", "e": "19.10.2026", "w": "Mögliche Bestellung von ca. 6 weiteren A330neo", "d": "Bloomberg, 15.07.2026", "n": "Nicht bestätigt. Condor und Airbus haben keinen Auftrag bekannt gegeben." },
       { "t": "new", "e": "19.10.2026", "w": "Wet-Lease Embraer E190 (German Airways, Helvetic)", "d": "Winter 2026/27 und Sommer 2027", "n": "Winter: Frankfurt – London Gatwick, Mailand, München, Zürich. Sommer 2027: Zürich, Mailand, Florenz, Tiflis, laut aviation.direct (06.11.2026) fliegt Helvetic im Sommer 2027 aber nicht mehr für Condor. Anzahl der Flugzeuge nicht genannt." },
@@ -91,7 +92,7 @@
     ["Condor Newsroom: Frankfurt – Abu Dhabi – Bangkok", "https://condor-newsroom.condor.com/de/de/newsroom/"],
     ["AeroRoutes: Condor Hamburg – Triest NS27", "https://www.aeroroutes.com/eng/261109-dens27trs"],
     ["aviation.direct: Helvetic beendet Wet-Lease für Condor 2027", "https://aviation.direct/helvetic-airways-beendet-wet-lease-einsaetze-fuer-condor-im-sommer-2027"],
-    ["AeroRoutes: Condor", "https://www.aeroroutes.com/eng/tag/Condor"],
+    ["aeroTELEGRAPH: Condor übernimmt 19. A330neo (D-ANRR)", "https://www.aerotelegraph.com/ticker/d-anrr-condor-uebernimmt-19-airbus-a330-neo/evy9nng"], ["AeroRoutes: Condor", "https://www.aeroroutes.com/eng/tag/Condor"],
     ["aeroTELEGRAPH: Condor City-Netz 2027", "https://www.aerotelegraph.com/airlines/condor-fliegt-2027-auch-nach-athen-florenz-und-stockholm/hb6seze"],
     ["Reisetopia: Dubai gestrichen", "https://reisetopia.de/news/condor-flugstreichungen-dubai-fluege/"],
     ["Reisetopia: Sanya", "https://reisetopia.de/news/condor-streicht-sanya-winterflugplan-2026-27/"],
